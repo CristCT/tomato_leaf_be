@@ -1,3 +1,3 @@
 """
-Servicios para ScanVeg AI
+Services for ScanVeg AI
 """

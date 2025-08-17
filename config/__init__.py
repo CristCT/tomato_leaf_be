@@ -1,3 +1,3 @@
 """
-Módulo de configuración para ScanVeg AI
+Configuration module for ScanVeg AI
 """

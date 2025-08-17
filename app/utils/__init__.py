@@ -1,3 +1,3 @@
 """
-Utilidades para ScanVeg AI
+Utilities for ScanVeg AI
 """
